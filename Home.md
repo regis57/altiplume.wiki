@@ -1,1 +1,16 @@
-Welcome to the altiplume wiki!
+# Altiplume — le wiki
+
+Un petit aérodrome postal des années 1930, dans un monde inventé. Jeu web cozy,
+gratuit, sans mot de passe. Le jeu : [altiplume.com](https://altiplume.com). Le code
+(AGPL-3.0) : [github.com/regis57/altiplume](https://github.com/regis57/altiplume).
+
+- **[Journal](Journal)** — le récit de l'aventure, chapitre par chapitre.
+- **[Coûts](Couts)** — ce que le projet coûte, euro par euro, et le temps passé.
+- **[Monde](Monde)** — les Vallées de Brume, les pilotes, les avions, les cartes.
+- **[Conception](Conception)** — le document de conception.
+- **[Démarrage](Demarrage)** — comment le projet a été mis en route.
+- **[Déploiement](Deploiement)** — le NAS, le tunnel, les tâches planifiées.
+- **[Registre des traitements](Registre-des-traitements)** — RGPD.
+
+_Ces pages sont des copies publiées automatiquement depuis le dossier `docs/` du
+dépôt. Pour corriger, modifier là-bas : le wiki suivra à la prochaine fusion._
