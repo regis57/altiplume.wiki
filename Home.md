@@ -4,6 +4,7 @@ Un petit aérodrome postal des années 1930, dans un monde inventé. Jeu web coz
 gratuit, sans mot de passe. Le jeu : [altiplume.com](https://altiplume.com). Le code
 (AGPL-3.0) : [github.com/regis57/altiplume](https://github.com/regis57/altiplume).
 
+- **[Les 24 heures](Les-24-heures)** — le résumé : chronologie, décisions clefs, échanges structurants.
 - **[Journal](Journal)** — le récit de l'aventure, chapitre par chapitre.
 - **[Coûts](Couts)** — ce que le projet coûte, euro par euro, et le temps passé.
 - **[Monde](Monde)** — les Vallées de Brume, les pilotes, les avions, les cartes.
