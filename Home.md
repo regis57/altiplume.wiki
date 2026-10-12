@@ -5,6 +5,7 @@ gratuit, sans mot de passe. Le jeu : [altiplume.com](https://altiplume.com). Le 
 (AGPL-3.0) : [github.com/regis57/altiplume](https://github.com/regis57/altiplume).
 
 - **[Les 24 heures](Les-24-heures)** — le résumé : chronologie, décisions clefs, échanges structurants.
+- **[Jour 2](Jour-2)** — le deuxième jour : faire grandir le jeu sans rien casser, puis tout passer au crible.
 - **[Journal](Journal)** — le récit de l'aventure, chapitre par chapitre.
 - **[Coûts](Couts)** — ce que le projet coûte, euro par euro, et le temps passé.
 - **[Monde](Monde)** — les Vallées de Brume, les pilotes, les avions, les cartes.

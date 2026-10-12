@@ -1,6 +1,7 @@
 **Altiplume**
 - [Accueil](Home)
 - [Les 24 heures](Les-24-heures)
+- [Jour 2](Jour-2)
 - [Journal](Journal)
 - [Coûts](Couts)
 - [Monde](Monde)
