@@ -8,6 +8,7 @@ gratuit, sans mot de passe. Le jeu : [altiplume.com](https://altiplume.com). Le 
 - **[Jour 2](Jour-2)** — le deuxième jour : faire grandir le jeu sans rien casser, puis tout passer au crible.
 - **[Jour 3](Jour-3)** — le troisième jour : la sécurité, ce qui tient par construction et ce qui se vérifie sans cesse.
 - **[Jour 4](Jour-4)** — le quatrième jour : les cartes disent vrai, ce que le jeu raconte est ce que le jeu fait.
+- **[Jour 5](Jour-5)** — le cinquième jour : le jeu montre le chemin, la route la plus proche et ce qui en sépare.
 - **[Journal](Journal)** — le récit de l'aventure, chapitre par chapitre.
 - **[Coûts](Couts)** — ce que le projet coûte, euro par euro, et le temps passé.
 - **[Monde](Monde)** — les Vallées de Brume, les pilotes, les avions, les cartes.
