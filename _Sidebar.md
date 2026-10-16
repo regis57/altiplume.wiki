@@ -5,6 +5,7 @@
 - [Jour 3](Jour-3)
 - [Jour 4](Jour-4)
 - [Jour 5](Jour-5)
+- [Jour 6](Jour-6)
 - [Journal](Journal)
 - [Coûts](Couts)
 - [Monde](Monde)
